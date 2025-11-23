@@ -128,12 +128,7 @@ export default function LoginScreen() {
             </TouchableOpacity>
           </View>
 
-          {/* Demo Credentials */}
-          <View style={styles.demoBox}>
-            <Text style={styles.demoTitle}>Demo Login</Text>
-            <Text style={styles.demoItem}>Email: demo@gomate.com</Text>
-            <Text style={styles.demoItem}>Password: demo123</Text>
-          </View>
+          
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
