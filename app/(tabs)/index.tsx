@@ -198,17 +198,19 @@ export default function HomeScreen() {
       
       {/* Search Bar */}
       <View style={styles.searchContainer}>
-        <Feather name="search" size={20} color="#666" />
+        <Feather name="search" size={20} color={theme.colors.textSecondary} />
         <TextInput
           style={styles.searchInput}
           placeholder="Search destinations or transport..."
           placeholderTextColor={theme.colors.textSecondary}
           value={searchQuery}
           onChangeText={handleSearch}
+          autoCapitalize="none"
+          autoCorrect={false}
         />
         {searchQuery.length > 0 && (
           <TouchableOpacity onPress={() => handleSearch('')}>
-            <Feather name="x" size={20} color="#666" />
+            <Feather name="x" size={20} color={theme.colors.textSecondary} />
           </TouchableOpacity>
         )}
       </View>
