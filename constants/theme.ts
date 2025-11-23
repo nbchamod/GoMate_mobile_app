@@ -27,6 +27,107 @@ export const Colors = {
   },
 };
 
+// Enhanced theme system for better UI/UX
+export const lightTheme = {
+  colors: {
+    primary: '#007AFF',
+    secondary: '#5856D6',
+    accent: '#FF9500',
+    background: '#F2F2F7',
+    surface: '#FFFFFF',
+    card: '#FFFFFF',
+    text: '#000000',
+    textSecondary: '#666666',
+    textDisabled: '#999999',
+    border: '#E5E5EA',
+    divider: '#E5E5EA',
+    error: '#FF3B30',
+    warning: '#FF9500',
+    success: '#34C759',
+    info: '#007AFF',
+    shadow: 'rgba(0, 0, 0, 0.1)',
+    overlay: 'rgba(0, 0, 0, 0.5)',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  borderRadius: {
+    sm: 6,
+    md: 10,
+    lg: 16,
+    xl: 24,
+  },
+  fontSize: {
+    xs: 12,
+    sm: 14,
+    md: 16,
+    lg: 18,
+    xl: 24,
+    xxl: 32,
+  },
+  fontWeight: {
+    regular: '400' as const,
+    medium: '500' as const,
+    semibold: '600' as const,
+    bold: '700' as const,
+  },
+};
+
+export const darkTheme = {
+  colors: {
+    primary: '#0A84FF',
+    secondary: '#5E5CE6',
+    accent: '#FF9F0A',
+    background: '#000000',
+    surface: '#1C1C1E',
+    card: '#2C2C2E',
+    text: '#FFFFFF',
+    textSecondary: '#8E8E93',
+    textDisabled: '#636366',
+    border: '#38383A',
+    divider: '#38383A',
+    error: '#FF453A',
+    warning: '#FF9F0A',
+    success: '#30D158',
+    info: '#0A84FF',
+    shadow: 'rgba(0, 0, 0, 0.3)',
+    overlay: 'rgba(0, 0, 0, 0.7)',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  borderRadius: {
+    sm: 6,
+    md: 10,
+    lg: 16,
+    xl: 24,
+  },
+  fontSize: {
+    xs: 12,
+    sm: 14,
+    md: 16,
+    lg: 18,
+    xl: 24,
+    xxl: 32,
+  },
+  fontWeight: {
+    regular: '400' as const,
+    medium: '500' as const,
+    semibold: '600' as const,
+    bold: '700' as const,
+  },
+};
+
 export const Fonts = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */
@@ -51,3 +152,6 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+
+export type Theme = typeof lightTheme;
+export type ThemeColors = Theme['colors'];
